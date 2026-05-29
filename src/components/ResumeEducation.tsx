@@ -28,7 +28,7 @@ export const ResumeEducation = () => (
             <div className="rounded-3xl border border-white/10 bg-slate-900/80 p-5">
               <p className="text-sm uppercase tracking-[0.3em] text-slate-500">Current Score</p>
               <p className="mt-2 text-lg font-semibold text-white">CGPA: {education.cgpa}</p>
-              <p className="mt-1 text-sm text-slate-400">As listed in resume</p>
+              <p className="mt-1 text-sm text-slate-400"></p>
             </div>
           </div>
           <a

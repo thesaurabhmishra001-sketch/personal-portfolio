@@ -3,15 +3,12 @@ import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { navLinks, socialLinks } from '../lib/data';
 import { smoothScroll } from '../lib/utils';
-import { ThemeToggle } from './ThemeToggle';
 
 interface NavbarProps {
   activeSection: string;
-  theme: 'dark' | 'light';
-  onToggleTheme: () => void;
 }
 
-export const Navbar = ({ activeSection, theme, onToggleTheme }: NavbarProps) => {
+export const Navbar = ({ activeSection }: NavbarProps) => {
   const [open, setOpen] = useState(false);
 
   return (
@@ -40,7 +37,6 @@ export const Navbar = ({ activeSection, theme, onToggleTheme }: NavbarProps) => 
           ))}
         </div>
         <div className="flex items-center gap-3">
-          <ThemeToggle theme={theme} onToggle={onToggleTheme} />
           <button
             type="button"
             className="inline-flex items-center justify-center rounded-full border border-surface bg-[color:var(--surface-strong)]/70 p-2 text-[color:var(--text)] shadow-theme backdrop-blur-xl md:hidden"

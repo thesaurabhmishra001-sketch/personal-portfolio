@@ -77,7 +77,7 @@ const AppContent = () => {
       <ScrollProgress />
       <div id="top" className="fixed inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(56,189,248,0.14),_transparent_24%),radial-gradient(circle_at_bottom_right,_rgba(168,85,247,0.12),_transparent_25%)]" />
       <div className="absolute inset-0 -z-20 bg-[radial-gradient(circle_at_center,_rgba(15,23,42,0.6),_rgba(2,6,23,0.92)_95%)]" />
-      <Navbar activeSection={activeSection} theme={theme} onToggleTheme={() => setTheme(theme === 'dark' ? 'light' : 'dark')} />
+      <Navbar activeSection={activeSection} />
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>
           <Route path="/" element={<PageWrapper onToast={handleToast} />} />
